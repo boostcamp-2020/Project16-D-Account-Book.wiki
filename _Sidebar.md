@@ -12,3 +12,5 @@
 
 </p>
 </details>
+
+📖 [학습공유](https://www.notion.so/8d876224ab0e41c3af9207b0183967dc)
