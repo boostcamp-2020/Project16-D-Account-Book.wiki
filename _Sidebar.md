@@ -8,7 +8,7 @@
 - [커밋 컨벤션](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [PR 컨벤션](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [코딩 컨벤션](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [명명 규칙]()
+- [명명 규칙](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/%EB%AA%85%EB%AA%85-%EA%B7%9C%EC%B9%99)
 
 </p>
 </details>
