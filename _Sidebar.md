@@ -14,6 +14,6 @@
 </details>
 
 ---
-📖 [학습공유](https://www.notion.so/8d876224ab0e41c3af9207b0183967dc)
+#### 📖 [학습공유](https://www.notion.so/8d876224ab0e41c3af9207b0183967dc)
 
-🔥 [트러블 슈팅](https://www.notion.so/Trouble-Shooting-10f9bc4a44d342a8a09f14fa67906706)
+#### 🔥 [트러블 슈팅](https://www.notion.so/Trouble-Shooting-10f9bc4a44d342a8a09f14fa67906706)
