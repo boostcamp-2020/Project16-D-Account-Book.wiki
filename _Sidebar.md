@@ -13,6 +13,8 @@
 </p>
 </details>
 
+[기술 스택 및 선정 이유🛠️](https://www.notion.so/158a594255e243d396b841adeb329c35)
+
 ---
 #### 📖 [학습공유](https://www.notion.so/8d876224ab0e41c3af9207b0183967dc)
 
