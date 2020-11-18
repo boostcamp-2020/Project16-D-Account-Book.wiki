@@ -3,7 +3,7 @@
 
 |주차|월|화|수|목|금|
 |-|-|-|-|-|-|
-|1주차||[02](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC)|03|04|05|
+|1주차||[02](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[03](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day03-%EC%8A%A4%ED%81%AC%EB%9F%BC)|04|05|
 |2주차|06|07|08|09|10|
 |3주차|11|12|13|14|15|
 |4주차|16|17|18|19|20|
