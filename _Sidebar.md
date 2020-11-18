@@ -13,12 +13,16 @@
 </p>
 </details>
 
-[기술 스택 및 선정 이유🛠️](https://www.notion.so/158a594255e243d396b841adeb329c35)
+---
+
+#### 🛠️ [기술 스택 및 선정 이유](https://www.notion.so/158a594255e243d396b841adeb329c35)
 
 #### 📑 [화면 명세서](https://docs.google.com/spreadsheets/d/1ipziJI9ioHXFO8qTcQXkfeTdzFM35a1JM2NkWCeW2ag/edit#gid=0)
 
 #### 🔑  [기획서](https://docs.google.com/presentation/d/1-SyD8w_GZbN9Cz9N493g8m-YUr5uew84Lm-SkCnyH30/edit?ts=5fb4c35c#slide=id.gac348bd56c_0_236)
+
 ---
+
 #### 📖 [학습공유](https://www.notion.so/8d876224ab0e41c3af9207b0183967dc)
 
 #### 🔥 [트러블 슈팅](https://www.notion.so/Trouble-Shooting-10f9bc4a44d342a8a09f14fa67906706)
