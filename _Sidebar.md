@@ -17,9 +17,11 @@
 
 #### 🛠️ [기술 스택 및 선정 이유](https://www.notion.so/158a594255e243d396b841adeb329c35)
 
+#### 🎨 [목업 디자인](https://ovenapp.io/project/bkzgVjwJ6L6jTUbHs4LOVAyxnwwTXY8Y#Pbjnp)
+
 #### 📑 [화면 명세서](https://docs.google.com/spreadsheets/d/1ipziJI9ioHXFO8qTcQXkfeTdzFM35a1JM2NkWCeW2ag/edit#gid=0)
 
-#### 🔑  [기획서](https://docs.google.com/presentation/d/1-SyD8w_GZbN9Cz9N493g8m-YUr5uew84Lm-SkCnyH30/edit?ts=5fb4c35c#slide=id.gac348bd56c_0_236)
+#### 🔑 [기획서](https://docs.google.com/presentation/d/1-SyD8w_GZbN9Cz9N493g8m-YUr5uew84Lm-SkCnyH30/edit?ts=5fb4c35c#slide=id.gac348bd56c_0_236)
 
 ---
 
