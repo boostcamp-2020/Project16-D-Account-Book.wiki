@@ -19,3 +19,5 @@
 #### 📖 [학습공유](https://www.notion.so/8d876224ab0e41c3af9207b0183967dc)
 
 #### 🔥 [트러블 슈팅](https://www.notion.so/Trouble-Shooting-10f9bc4a44d342a8a09f14fa67906706)
+
+#### 📑 [화면 명세서](https://docs.google.com/spreadsheets/d/1ipziJI9ioHXFO8qTcQXkfeTdzFM35a1JM2NkWCeW2ag/edit#gid=0)
