@@ -23,7 +23,7 @@
 
 #### 🔑 [기획서](https://docs.google.com/presentation/d/1-SyD8w_GZbN9Cz9N493g8m-YUr5uew84Lm-SkCnyH30/edit?ts=5fb4c35c#slide=id.gac348bd56c_0_236)
 
-#### [ERD]()
+#### ☸️ [ERD](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/ERD)
 
 ---
 
