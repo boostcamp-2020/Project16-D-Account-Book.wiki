@@ -23,6 +23,8 @@
 
 #### 🔑 [기획서](https://docs.google.com/presentation/d/1-SyD8w_GZbN9Cz9N493g8m-YUr5uew84Lm-SkCnyH30/edit?ts=5fb4c35c#slide=id.gac348bd56c_0_236)
 
+#### [ERD]()
+
 ---
 
 #### 📖 [학습공유](https://www.notion.so/8d876224ab0e41c3af9207b0183967dc)
