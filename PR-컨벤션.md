@@ -14,4 +14,4 @@
 
 ### 예시  
 
-![image](https://user-images.githubusercontent.com/26829633/99809573-d3439b00-2b85-11eb-846d-af9f96bfd0b6.png)
+![image](https://user-images.githubusercontent.com/26829633/99809902-51a03d00-2b86-11eb-837b-68fe8356cfb1.png)
