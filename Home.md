@@ -1,3 +1,50 @@
+### 팀 일과표 ⏰ 
+
+<table style="text-align:center">
+    <thead>
+        <tr>
+            <th>시간</th>
+			<th>오프라인 미팅날</th>
+			<th>그 외</th>
+        </tr>
+    </thead>
+    <tbody>
+		<tr>
+			<td>10:00-10:15</td>
+			<td colspan=2>데일리 스크럼</td>
+		</tr>
+		<tr>
+			<td>10:15-12:00</td>
+			<td colspan=2>PR merge 및 회의, 개발</td>
+		</tr>
+		<tr>
+			<td>12:00-13:00</td>
+			<td colspan=2>점심 시간</td>
+		</tr>
+		<tr>
+			<td>13:00-17:45</td>
+			<td rowspan=3>행사 및 수업 참여, 개발</td>
+			<td>행사 및 수업 참여, 개발</td>
+		</tr>
+		<tr>
+			<td>17:45-18:00</td>
+			<td>데일리 회고</td>
+		</tr>
+		<tr>
+			<td>18:00-18:45</td>
+			<td rowspan=2>저녁 시간</td>
+		</tr>
+		<tr>
+			<td>18:45-19:00</td>
+			<td>데일리 회고</td>
+		</tr>
+		<tr>
+			<td>19:00-</td>
+			<td colspan=2>자유롭게 휴식 및 개발</td>
+		</tr>
+    </tbody>
+</table>
+
 
 ### 데일리 스크럼 📖 
 
