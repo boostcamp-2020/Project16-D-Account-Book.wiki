@@ -1,52 +1,56 @@
 ### 팀 일과표 ⏰ 
 
-<table style="text-align:center">
+<table>
     <thead>
         <tr>
-            <th>시간</th>
-			<th>오프라인 미팅날</th>
-			<th>그 외</th>
+            <th align="center">시간</th>
+            <th align="center">오프라인 미팅날</th>
+            <th align="center">그 외</th>
         </tr>
     </thead>
     <tbody>
 		<tr>
-			<td>10:00-10:15</td>
-			<td colspan=2>데일리 스크럼</td>
+			<td align="center">10:00-10:15</td>
+			<td colspan=2 align="center">데일리 스크럼</td>
 		</tr>
 		<tr>
-			<td>10:15-12:00</td>
-			<td colspan=2>PR merge 및 회의, 개발</td>
+			<td align="center">10:15-12:00</td>
+			<td colspan=2 align="center">PR merge 및 회의, 개발</td>
 		</tr>
 		<tr>
-			<td>12:00-13:00</td>
-			<td colspan=2>점심 시간</td>
+			<td align="center">12:00-13:00</td>
+			<td colspan=2 align="center">점심 시간</td>
 		</tr>
 		<tr>
-			<td>13:00-17:45</td>
-			<td rowspan=3>행사 및 수업 참여, 개발</td>
-			<td>행사 및 수업 참여, 개발</td>
+			<td align="center">13:00-17:45</td>
+			<td rowspan=3 align="center">행사 및 수업 참여, 개발</td>
+			<td align="center">행사 및 수업 참여, 개발</td>
 		</tr>
 		<tr>
-			<td>17:45-18:00</td>
-			<td>데일리 회고</td>
+			<td align="center">17:45-18:00</td>
+			<td align="center">데일리 회고</td>
 		</tr>
 		<tr>
-			<td>18:00-18:45</td>
-			<td rowspan=2>저녁 시간</td>
+			<td align="center">18:00-18:45</td>
+			<td rowspan=2 align="center">저녁 시간</td>
 		</tr>
 		<tr>
-			<td>18:45-19:00</td>
-			<td>데일리 회고</td>
+			<td align="center">18:45-19:00</td>
+			<td align="center">데일리 회고</td>
 		</tr>
 		<tr>
-			<td>19:00-</td>
-			<td colspan=2>자유롭게 휴식 및 개발</td>
+			<td align="center">19:00-</td>
+			<td colspan=2 align="center">자유롭게 휴식 및 개발</td>
 		</tr>
     </tbody>
 </table>
 
 
 ### 데일리 스크럼 및 주간 스프린트 회의 📖 
+
+> 월요일 : 주간 스프린트 회의
+>
+> 화요일 - 금요일 : 데일리 스크럼
 
 |주차|월|화|수|목|금|
 |-|-|-|-|-|-|
@@ -57,6 +61,10 @@
 |5주차|21|22|23|24|25|
 
 ### 데일리 회고 및 주간 회고 🤔 
+
+> 월요일 - 목요일 : 데일리 회고
+>
+> 금요일 : 주간 회고
 
 |주차|월|화|수|목|금|
 |-|-|-|-|-|-|
