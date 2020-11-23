@@ -7,6 +7,7 @@
 - [브랜치 전략](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - [커밋 컨벤션](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [PR 컨벤션](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [이슈 컨벤션](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/%EC%9D%B4%EC%8A%88-%EA%B7%9C%EC%B9%99)
 - [코딩 컨벤션](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [명명 규칙](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/%EB%AA%85%EB%AA%85-%EA%B7%9C%EC%B9%99)
 
