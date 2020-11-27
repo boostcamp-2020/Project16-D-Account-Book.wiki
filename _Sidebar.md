@@ -14,6 +14,14 @@
 </p>
 </details>
 
+<details><summary> 팀 규칙 </summary>
+<p>
+
+- [2주차 피어세션]()
+
+</p>
+</details>
+
 ---
 
 #### 🛠️ [기술 스택 및 선정 이유](https://www.notion.so/158a594255e243d396b841adeb329c35)
