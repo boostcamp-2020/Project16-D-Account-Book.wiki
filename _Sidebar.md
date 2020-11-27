@@ -14,7 +14,7 @@
 </p>
 </details>
 
-<details><summary> 팀 규칙 </summary>
+<details><summary> 피어세션 </summary>
 <p>
 
 - [2주차 피어세션]()
