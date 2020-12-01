@@ -74,9 +74,12 @@
 |4주차|16|17|18|19|20|
 |5주차|21|22|23|24|25|
 
+
+
 ### 회의 🎙️
 | 회의 진행 일시 | 회의록 링크 | 
 | :-----------: | :--------: |
 | 2020.11.22(일) 20:00-21:50 | [:paperclip:](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/2020.11.22(%EC%9D%BC)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020.11.23(월) 10:25-10:50 | [:paperclip:](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/2020.11.23(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020.11.26(목) 10:20-12:00 | [:paperclip:](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/2020.11.26(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
+| 2020.11.30(월) 11:30-17:00 | [:paperclip:](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/2020.11.30(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
