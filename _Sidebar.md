@@ -1,4 +1,4 @@
-#### [❤️ Home ❤️]()
+#### [❤️ Home ❤️](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki)
 
 <details><summary> 팀 규칙 </summary>
 <p>
