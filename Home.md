@@ -56,7 +56,7 @@
 |-|-|-|-|-|-|
 |1주차||[02](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[03](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day03-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[04](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day04-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[05](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day05-%EC%8A%A4%ED%81%AC%EB%9F%BC)|
 |2주차|[06](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Week02-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)|[07](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day07-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[08](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day08-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[09](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day09-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[10](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day10-%EC%8A%A4%ED%81%AC%EB%9F%BC)|
-|3주차|[11](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Week03-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)|[12](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day12-%EC%8A%A4%ED%81%AC%EB%9F%BC)|13|14|15|
+|3주차|[11](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Week03-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)|[12](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day12-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[13](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day13-%EC%8A%A4%ED%81%AC%EB%9F%BC)|14|15|
 |4주차|16|17|18|19|20|
 |5주차|21|22|23|24|25|
 
@@ -70,7 +70,7 @@
 |-|-|-|-|-|-|
 |1주차|[01](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day01-%ED%9A%8C%EA%B3%A0)|[02](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day02-%ED%9A%8C%EA%B3%A0)|[03](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day03-%ED%9A%8C%EA%B3%A0)|[04](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day04-%ED%9A%8C%EA%B3%A0)|[05](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/week01-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)|
 |2주차|[06](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day06-%ED%9A%8C%EA%B3%A0)|[07](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day07-%ED%9A%8C%EA%B3%A0)|[08](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day08-%ED%9A%8C%EA%B3%A0)|[09](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day09-%ED%9A%8C%EA%B3%A0)|[10](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/week02-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)|
-|3주차|[11](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day11-%ED%9A%8C%EA%B3%A0)|[12](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day12-%ED%9A%8C%EA%B3%A0)|[13](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day13-%EC%8A%A4%ED%81%AC%EB%9F%BC)|14|15|
+|3주차|[11](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day11-%ED%9A%8C%EA%B3%A0)|[12](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/Day12-%ED%9A%8C%EA%B3%A0)|13|14|15|
 |4주차|16|17|18|19|20|
 |5주차|21|22|23|24|25|
 
