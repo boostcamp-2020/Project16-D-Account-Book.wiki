@@ -100,7 +100,7 @@
 **요청문 예시**
 
 ```
-http://localhost:5000/api/oauth/naver
+http://localhost:5000/api/oauth/login/naver
 ```
 
 **요청 변수 정보**
