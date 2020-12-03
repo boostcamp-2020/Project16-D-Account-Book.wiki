@@ -1,4 +1,3 @@
-
 # API Documentation
 
 **:warning: 꾸준히 업데이트 중입니다 :warning:**
@@ -16,8 +15,7 @@
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
-| GET | api/oauth/naver | Naver OAuth를 활용한 회원의 로그인 |
-| GET | api/oauth/kakao | Kakao OAuth를 활용한 회원의 로그인 |
+| GET | api/oauth/:provider | OAuth를 활용한 로그인 |
 
 #### [가계부 (Accountbook)]()
 
@@ -54,7 +52,7 @@
 | DELETE   | api/transactions/expenditure/:expenditure_id | 가계부 내 특정 지출 내역 삭제 |
 
 
-#### [카테고리 (Category)]()
+#### [카테고리 (Category)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#5-category)
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
@@ -136,20 +134,32 @@ http://localhost:5000/api/oauth/naver
 
 <br>
 
-### 5. Category
-#### 5.3 수입 카테고리 조회
+# 5. Category
+### 5.3 수입 카테고리 조회
 
 | 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
 | GET   | api/categories/income/?accountbook_id	 | 수입 카테고리 조회 |
 
-**Sample**
+### 요청 (Request)
+
+**요청문 예시**
 
 ```
 localhost:5000/api/categories/income?accountbook_id=1
 ```
 
-**Response**
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| accountbook_id | Integer     | Y | - | 조회하고자 하는 가계부 고유 식별 번호 |
+
+<br>
+
+### 응답 (Response)
+
+**응답**
 
 ```json=
 [
@@ -172,28 +182,36 @@ localhost:5000/api/categories/income?accountbook_id=1
 ]
 ```
 
-**Status**
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id  | Integer | 해당 가계부 내에 존재하는 수입 카테고리 고유 식별 번호 |
+| name | String | 해당 가계부 내에 존재하는 수입 카테고리 이름 |
+| color | String | 해당 가계부 내에 존재하는 수입 카테고리 라벨의 색상 |
 
-| Code | Description |
-| ---- | ----------- |
-| 200  | 로그인 성공 |
-| 400  | 로그인 실패 |
+<br>
 
+### 5.4 지출 카테고리 조회
 
-
-#### 5.4 지출 카테고리 조회
-
-| Method | URI       | description                            |
+| 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
 | GET   | api/categories/expenditure/?accountbook_id	| 가계부에 속한 지출 카테고리 조회 |
 
-**Sample**
+### 요청 (Request)
+
+**요청문 예시**
 
 ```
 localhost:5000/api/categories/expenditure?accountbook_id=1
 ```
 
-**Response**
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| accountbook_id | Integer     | Y | - | 조회하고자 하는 가계부 고유 식별 번호 |
+
+**응답**
 
 ```json=
 [
@@ -220,9 +238,9 @@ localhost:5000/api/categories/expenditure?accountbook_id=1
 ]
 ```
 
-**Status**
-
-| Code | Description |
-| ---- | ----------- |
-| 200  | 로그인 성공 |
-| 400  | 로그인 실패 |
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id  | Integer | 해당 가계부 내에 존재하는 지출 카테고리 고유 식별 번호 |
+| name | String | 해당 가계부 내에 존재하는 지출 카테고리 이름 |
+| color | String | 해당 가계부 내에 존재하는 지출 카테고리 라벨의 색상 |
