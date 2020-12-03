@@ -12,7 +12,7 @@
 
 ###  Summary
 
-#### [로그인 (Login)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs/_edit#1-login)
+#### [로그인 (Login)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#1-login)
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
