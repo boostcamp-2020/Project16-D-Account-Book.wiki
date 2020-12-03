@@ -3,19 +3,25 @@
 
 **:warning: 꾸준히 업데이트 중입니다 :warning:**
 
-> API 개발할 때마다 요청 변수(서브 쿼리 내용), reqeust body, response, status, 요청문 샘플을 적어주기
+> API 개발할 때마다 요청 변수(서브 쿼리 내용), reqeust body, response, 요청문 샘플을 적어주기<br>
+>
+> - GET일때는 요청문 예시, 응답 정보, 응답 예시
+> - POST일때는 요청 변수 정보, 응답 정보, 응답 예시
+> - PATCH일때는 요청 변수 정보, 응답 정보, 응답 예시
+> - DELETE일때는 요청문 예시, 응답 정보, 응답 예시
 
 ###  Summary
 
-#### [Login]()
+#### [로그인 (Login)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs/_edit#1-login)
 
-| Method   | URI      | Description |
+| 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
-| GET | api/login/naver | Naver OAuth를 활용한 회원의 로그인 |
+| GET | api/oauth/naver | Naver OAuth를 활용한 회원의 로그인 |
+| GET | api/oauth/kakao | Kakao OAuth를 활용한 회원의 로그인 |
 
-#### [Accountbook]()
+#### [가계부 (Accountbook)]()
 
-| Method   | URI      | Description |
+| 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
 | POST     | api/accountbooks | 가계부 생성 |
 | GET      | api/accountbooks | 유저가 소유한 가계부 목록 조회 |
@@ -23,9 +29,9 @@
 | PATCH    | api/accountbooks/:accountbook_id | 일반구성원이 수행하는 가계부 표지 수정 |
 | DELETE   | api/accountbooks/:id | 가계부 삭제 |
 
-#### [Social]()
+#### [소셜 (Social)]()
 
-| Method   | URI      | Description |
+| 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
 | POST     | api/social | 가계부에 구성원을 추가  |
 | GET      | api/social/users/?accountbook_id | 가계부에 있는 유저 목록 조회 |
@@ -33,9 +39,9 @@
 | PATCH    | api/social | 특정 구성원에게 관리자 권한 부여 |
 | DELETE   | api/social/?user_id | 가계부 내 특정 유저를 추방 |
 
-#### [Accountbook Transaction]()
+#### [거래 내역 (Accountbook Transaction)]()
 
-| Method   | URI      | Description |
+| 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
 | POST     | api/transactions/income | 가계부 수입 내역 생성 |
 | POST     | api/transactions/expenditure | 가계부 지출 내역 생성 |
@@ -48,9 +54,9 @@
 | DELETE   | api/transactions/expenditure/:expenditure_id | 가계부 내 특정 지출 내역 삭제 |
 
 
-#### [Category]()
+#### [카테고리 (Category)]()
 
-| Method   | URI      | Description |
+| 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
 | POST     | api/categories/income | 수입 카테고리 생성 |
 | POST     | api/categories/expenditure | 지출 카테고리 생성 |
@@ -61,9 +67,9 @@
 | DELETE   | api/categories/income/:income_category_id | 수입 카테고리 삭제 |
 | DELETE   | api/categories/expenditure/:expenditure_category_id | 지출 카테고리 삭제 |
 
-#### [Account]()
+#### [계좌/결제수단 (Account)]()
 
-| Method   | URI      | Description |
+| 메서드 | 요청 URI   | 설명 |
 | -------- | --------     | ----------- |
 | POST     | api/accounts | 새로운 계좌(결제수단) 생성 |
 | GET      | api/accounts/?accountbook_id | 계좌(결제수단) 목록 조회 |
@@ -73,7 +79,7 @@
 
 #### [CSV]()
 
-| Method   | URI      | Description |
+| 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
 | POST    | api/csv | 사용자가 업로드한 CSV 파일을 전체 거래내역에 추가 |
 | GET    | api/csv/?accountbook_id | 전체 거래내역을 CSV 파일로 만들어 반환 |
@@ -81,63 +87,59 @@
 
 <br>
 
-### 1. Login
+# 1. Login
 
-#### 1-1. Naver OAuth Login
+### 1-1. OAuth 로그인
 
-| Method | URI       | description                            |
+| 메서드 | 요청 URI   | 설명 |
 | ------ | --------- | -------------------------------------- |
-| GET   | api/login/naver | Naver OAuth를 활용한 회원의 로그인 |
+| GET   | api/oauth/login/:provider | OAuth를 활용한 로그인 |
 
-**Sample**
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
 
 ```
-https://nid.naver.com/oauth2.0/authorize?response_type=code&client_id=CLIENT_ID&state=STATE_STRING&redirect_uri=CALLBACK_URL
+http://localhost:5000/api/oauth/naver
 ```
 
-**Response**
+**요청 변수 정보**
 
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| provider | String     | Y | - | OAuth 인증 제공자 이름 <br>1) 네이버 로그인: 'naver'<br> 2) 카카오 로그인: 'kakao' |
+
+<br>
+
+### 응답 (Response)
+
+- `ctx.cookies`에 jwt 토큰값이 담긴다.
+- `ctx.state.user`에 다음과 같은 정보가 담겨 반환된다.
 ```json=
 {
-    user: "[유저 정보 객체]",
-    token: "[현재 로그인 성공한 유저의 토큰]"
-}
-
-
-{
-  "user": {
-    "uid": 1,
-    "userId": "test",
-    "password": "$2b$12$PB.gWmhdULOJu/A7ldfBpO0eQGF0r95ptbjTwlWTZpse4qfB/ZQcm",
-    "nickname": "test_nickname",
-    "OAuth": false,
-    "resourceServer": "local",
-    "createdAt": "2020-10-29T05:49:17.000Z",
-    "updatedAt": "2020-10-29T05:49:17.000Z"
-  },
-  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjIsInVzZXJJZCI6InRlc3RzZHNkczEyMTIiLCJwYXNzd29yZCI6IiQyYiQxMiRQQi5nV21oZFVMT0p1L0E3bGRmQnBPMGVRR0Ywcjk1cHRialR3bFdUWnBzZTRxZkIvWlFjbSIsIm5pY2tuYW1lIjoidGVzdF9uaWNrbmFtZSIsIk9BdXRoIjpmYWxzZSwicmVzb3VyY2VTZXJ2ZXIiOiJsb2NhbCIsImNyZWF0ZWRBdCI6IjIwMjAtMTAtMjlUMDU6NDk6MTcuMDAwWiIsInVwZGF0ZWRBdCI6IjIwMjAtMTAtMjlUMDU6NDk6MTcuMDAwWiIsImlhdCI6MTYwNDAyMTY5MH0.vTY-UuBtctMceP8xfnBbqZsDlg3kz-8rTyMkwCpIl4o"
+  id: 1,
+  provider: 'naver',
+  nickname: 'testNickname',
+  profileUrl: 'https://i.imgur.com/0kGli9o.jpg'
 }
 ```
 
-**Status**
-
-| Code | Description |
-| ---- | ----------- |
-| 200  | 로그인 성공 |
-| 400  | 로그인 실패 |
-
-
-GET일때는 Sample, Response, Status
-POST일때는 Request, Response, Status 
-PATCH일때는 Request, Response, Status
-DELETE일때는 Sample, Response, Status
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id  | Integer | 사용자 고유 회원번호 |
+| provider | String | 인증 제공자 이름 |
+| nickname | String | 사용자 별명 |
+| profileUrl | String | 사용자 프로필사진 URL |
 
 <br>
 
 ### 5. Category
 #### 5.3 수입 카테고리 조회
 
-| Method | URI       | description                            |
+| 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
 | GET   | api/categories/income/?accountbook_id	 | 수입 카테고리 조회 |
 
