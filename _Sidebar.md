@@ -34,7 +34,7 @@
 
 #### ☸️ [ERD](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/ERD)
 
-#### [API Docs](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs)
+#### ✏️ [API Docs](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs)
 
 ---
 
