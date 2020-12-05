@@ -244,3 +244,64 @@ localhost:5000/api/categories/expenditure?accountbook_id=1
 | id  | Integer | 해당 가계부 내에 존재하는 지출 카테고리 고유 식별 번호 |
 | name | String | 해당 가계부 내에 존재하는 지출 카테고리 이름 |
 | color | String | 해당 가계부 내에 존재하는 지출 카테고리 라벨의 색상 |
+
+# 6. Accounts
+
+### 6.2 지출 카테고리 조회
+
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| GET   | api/accounts/?accountbook_id		| 계좌(결제수단) 목록 조회|
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/accounts?accountbook_id=1
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| accountbook_id | Integer     | Y | - | 조회하고자 하는 가계부 고유 식별 번호 |
+
+**응답**
+
+```json=
+[
+    {
+        "id": 1,
+        "name": "삼성카드",
+        "color": "tomato"
+    },
+    {
+        "id": 2,
+        "name": "국민카드",
+        "color": "dodgerblue"
+    },
+    {
+        "id": 3,
+        "name": "농협카드",
+        "color": "red"
+    },
+    {
+        "id": 4,
+        "name": "우리카드",
+        "color": "blue"
+    },
+    {
+        "id": 5,
+        "name": "신한카드",
+        "color": "green"
+    }
+]
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id  | Integer | 해당 가계부 내에 존재하는 결제수단 고유 식별 번호 |
+| name | String | 해당 가계부 내에 존재하는 결제수단 이름 |
+| color | String | 해당 가계부 내에 존재하는 결제수단 라벨의 색상 |
