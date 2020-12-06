@@ -11,11 +11,12 @@
 
 ###  Summary
 
-#### [로그인 (Login)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#1-login)
+#### [유저 (User)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#1-login)
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
 | GET | api/oauth/:provider | OAuth를 활용한 로그인 |
+| GET | api/oauth/logout | 로그아웃 |
 
 #### [가계부 (Accountbook)]()
 
@@ -37,7 +38,7 @@
 | PATCH    | api/social | 특정 구성원에게 관리자 권한 부여 |
 | DELETE   | api/social/?user_id | 가계부 내 특정 유저를 추방 |
 
-#### [거래 내역 (Accountbook Transaction)]()
+#### [거래 내역 (Transaction)]()
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
@@ -85,7 +86,7 @@
 
 <br>
 
-# 1. Login
+# 1. 유저 (User)
 
 ### 1-1. OAuth 로그인
 
@@ -134,7 +135,35 @@ http://localhost:5000/api/oauth/login/naver
 
 <br>
 
-# 4. Transaction
+### 1-2. 로그아웃
+
+| 메서드 | 요청 URI   | 설명 |
+| ------ | --------- | -------------------------------------- |
+| GET   | api/oauth/logout | 로그아웃 |
+
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+http://localhost:5000/api/oauth/logout
+```
+
+<br>
+
+### 응답 (Response)
+
+- `ctx.cookies`에 jwt 토큰값이 사라진다.
+
+**응답 코드**
+- 로그아웃이 성공적으로 수행될 경우, status 204
+- 로그아웃이 실패했을 경우, status 500
+
+<br>
+
+# 4. 거래 내역 (Transaction)
 ### 4.1 수입 거래내역 생성
 
 | 메서드 | 요청 URI       | description                            |
