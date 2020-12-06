@@ -53,7 +53,7 @@
 | DELETE   | api/transactions/expenditure/:expenditure_id | 가계부 내 특정 지출 내역 삭제 |
 
 
-#### [카테고리 (Category)]()
+#### [카테고리 (Category)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#5-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-category)
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
@@ -483,7 +483,7 @@ localhost:5000/api/categories/expenditure?accountbook_id=1
 | name | String | 해당 가계부 내에 존재하는 지출 카테고리 이름 |
 | color | String | 해당 가계부 내에 존재하는 지출 카테고리 라벨의 색상 |
 
-# 6. Accounts
+# 6. 계좌/결제수단 (Account)
 
 ### 6.2 지출 카테고리 조회
 
