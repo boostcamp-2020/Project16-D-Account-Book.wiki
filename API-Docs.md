@@ -18,7 +18,7 @@
 | GET | api/oauth/:provider | OAuth를 활용한 로그인 |
 | GET | api/oauth/logout | 로그아웃 |
 
-#### [가계부 (Accountbook)]()
+#### [가계부 (Accountbook)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#2-%EA%B0%80%EA%B3%84%EB%B6%80-accountbook)
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
@@ -160,6 +160,8 @@ http://localhost:5000/api/oauth/logout
 **응답 코드**
 - 로그아웃이 성공적으로 수행될 경우, status 204
 - 로그아웃이 실패했을 경우, status 500
+
+<br>
 
 # 2. 가계부 (Accountbook)
 
