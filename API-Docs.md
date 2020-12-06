@@ -161,6 +161,49 @@ http://localhost:5000/api/oauth/logout
 - 로그아웃이 성공적으로 수행될 경우, status 204
 - 로그아웃이 실패했을 경우, status 500
 
+# 2. 가계부 (Accountbook)
+
+### 2-2. 가계부 목록 조회
+
+| 메서드 | 요청 URI   | 설명 |
+| ------ | --------- | -------------------------------------- |
+| GET      | api/accountbooks | 유저가 소유한 가계부 목록 조회 |
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+http://localhost:5000/api/accountbooks
+```
+
+<br>
+
+### 응답 (Response)
+
+```json=
+[
+    {
+        "id": 2,
+        "authority": false,
+        "description": "테스트용 accountbook",
+        "color": "#1E90FF",
+        "accountbookId":1
+    },
+    ...
+]
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id  | Integer | 사용자와 가계부 간 관계 테이블 내 고유 식별 번호 |
+| authority | Boolean | 해당 가계부에 대한 관리자 권한 여부 |
+| description | String | 사용자가 설정해놓은 가계부에 대한 설명 |
+| color | String | 사용자가 설정해놓은 가계부 색상 |
+| accountbookId | Integer | 해당 가계부의 고유 식별 번호 |
+
 <br>
 
 # 4. 거래 내역 (Transaction)
