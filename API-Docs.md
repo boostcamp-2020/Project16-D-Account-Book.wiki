@@ -38,7 +38,7 @@
 | PATCH    | api/social | 특정 구성원에게 관리자 권한 부여 |
 | DELETE   | api/social/?user_id | 가계부 내 특정 유저를 추방 |
 
-#### [거래 내역 (Transaction)]()
+#### [거래 내역 (Transaction)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#4-%EA%B1%B0%EB%9E%98-%EB%82%B4%EC%97%AD-transaction)
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
@@ -53,7 +53,7 @@
 | DELETE   | api/transactions/expenditure/:expenditure_id | 가계부 내 특정 지출 내역 삭제 |
 
 
-#### [카테고리 (Category)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#4-%EA%B1%B0%EB%9E%98-%EB%82%B4%EC%97%AD-transaction)
+#### [카테고리 (Category)]()
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
