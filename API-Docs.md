@@ -231,7 +231,7 @@ localhost:5000/api/transactions/expenditure
 ```body
 { 
     "accountbookId":1, 
-    "incomeCategoryId":1,
+    "expenditureCategoryId":1,
     "accountId":1, 
     "amount":5000, 
     "place":"안녕하세요", 
