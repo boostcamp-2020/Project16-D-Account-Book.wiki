@@ -211,6 +211,8 @@ localhost:5000/api/transactions/income
 | category | object | 수입 카테고리 |
 | account | object | 결제수단 카테고리 |
 
+<br>
+
 ### 4.2 수입 거래내역 생성
 
 | 메서드 | 요청 URI       | description                            |
@@ -287,6 +289,59 @@ localhost:5000/api/transactions/expenditure
 | category | object | 수입 카테고리 |
 | account | object | 결제수단 카테고리 |
 
+<br>
+
+### 4.5 가계부 수입 지출 내역 조회
+
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| GET   | api/transacions?accountbook_id&start_date&end_date | 수입 거래내역 생성 |
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/transactions?accountbook_id=1&start_date=2020.11.01&end_date=2020.12.31
+```
+### 응답 (Response)
+
+**응답**
+
+```json=
+[
+    {
+        "id": 1,
+        "amount": 7500,
+        "place": "맘스터치",
+        "date": "2020-11-30T15:00:00.000Z",
+        "memo": null,
+        "category": {
+            "id": 3,
+            "name": "경조사",
+            "color": "red"
+        },
+        "account": {
+            "id": 1,
+            "name": "삼성카드",
+            "color": "tomato"
+        }
+    }
+]
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 거래내역 id |
+| amount | Integer| 거래금액 |
+| place | string | 거래내역 내용 |
+| date | date format| 거래일 |
+| memo | string | 거래내역 메모 |
+| category | object | 수입 카테고리 |
+| account | object | 결제수단 카테고리 |
+
+<br>
 
 # 5. Category
 ### 5.3 수입 카테고리 조회
