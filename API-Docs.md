@@ -134,6 +134,84 @@ http://localhost:5000/api/oauth/login/naver
 
 <br>
 
+# 4. Transaction
+### 4.1 수입 거래내역 생성
+
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| POST   | api/transactions/income		 | 수입 거래내역 생성 |
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/transactions/income
+```
+
+**body**
+```body
+{ 
+    "accountbookId":1, 
+    "incomeCategoryId":1,
+    "accountId":1, 
+    "amount":5000, 
+    "content":"안녕하세요", 
+    "date":"2020-12-04", 
+    "memo":"반갑습니다."
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| accountbookId | Integer  | Y | - | 가계부 id |
+| incomeCategoryId | Integer  | Y | - | 수입 카테고리 id |
+| accountId | Integer  | Y | - | 결제수단 Id |
+| amount | Integer  | Y | - | 거래금액 |
+| content | string  | Y | - | 거래내역 내용 |
+| date | date format | Y | - | 거래일 |
+| memo | string | N | - | 거래내역 메모 |
+
+<br>
+
+### 응답 (Response)
+
+**응답**
+
+```json=
+{
+    "id": 23,
+    "amount": 5000,
+    "content": "안녕하세요",
+    "date": "2020-12-04T00:00:00.000Z",
+    "memo": "반갑습니다.",
+    "category": {
+        "id": 1,
+        "name": "타행이체",
+        "color": "#1E90FF"
+    },
+    "account": {
+        "id": 1,
+        "name": "삼성카드",
+        "color": "#1E90FF"
+    }
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 거래내역 id |
+| amount | Integer| 거래금액 |
+| content | string | 거래내역 내용 |
+| date | date format| 거래일 |
+| memo | string | 거래내역 메모 |
+| category | object | 수입 카테고리 |
+| account | object | 결제수단 카테고리 |
+
+
 # 5. Category
 ### 5.3 수입 카테고리 조회
 
