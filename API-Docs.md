@@ -372,7 +372,7 @@ localhost:5000/api/transactions?accountbook_id=1&start_date=2020.11.01&end_date=
 
 <br>
 
-# 5. Category
+# 5. 카테고리 (Category)
 ### 5.3 수입 카테고리 조회
 
 | 메서드 | 요청 URI       | description                            |
