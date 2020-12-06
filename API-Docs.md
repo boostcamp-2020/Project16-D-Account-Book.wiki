@@ -66,7 +66,7 @@
 | DELETE   | api/categories/income/:income_category_id | 수입 카테고리 삭제 |
 | DELETE   | api/categories/expenditure/:expenditure_category_id | 지출 카테고리 삭제 |
 
-#### [계좌/결제수단 (Account)]()
+#### [계좌/결제수단 (Account)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#6-%EA%B3%84%EC%A2%8C%EA%B2%B0%EC%A0%9C%EC%88%98%EB%8B%A8-account)
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | --------     | ----------- |
@@ -482,6 +482,8 @@ localhost:5000/api/categories/expenditure?accountbook_id=1
 | id  | Integer | 해당 가계부 내에 존재하는 지출 카테고리 고유 식별 번호 |
 | name | String | 해당 가계부 내에 존재하는 지출 카테고리 이름 |
 | color | String | 해당 가계부 내에 존재하는 지출 카테고리 라벨의 색상 |
+
+<br>
 
 # 6. 계좌/결제수단 (Account)
 
