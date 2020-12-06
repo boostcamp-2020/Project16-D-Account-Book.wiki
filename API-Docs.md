@@ -184,6 +184,8 @@ http://localhost:5000/api/accountbooks
 
 ### 응답 (Response)
 
+**응답 예시**
+
 ```json=
 [
     {
@@ -252,7 +254,7 @@ localhost:5000/api/transactions/income
 
 ### 응답 (Response)
 
-**응답**
+**응답 예시**
 
 ```json=
 {
@@ -330,7 +332,7 @@ localhost:5000/api/transactions/expenditure
 
 ### 응답 (Response)
 
-**응답**
+**응답 예시**
 
 ```json=
 {
@@ -380,7 +382,7 @@ localhost:5000/api/transactions?accountbook_id=1&start_date=2020.11.01&end_date=
 ```
 ### 응답 (Response)
 
-**응답**
+**응답 예시**
 
 ```json=
 [
@@ -442,7 +444,7 @@ localhost:5000/api/categories/income?accountbook_id=1
 
 ### 응답 (Response)
 
-**응답**
+**응답 예시**
 
 ```json=
 [
@@ -494,7 +496,9 @@ localhost:5000/api/categories/expenditure?accountbook_id=1
 | :----: | :--------------: | :-------: | :-------: |  :----------: |
 | accountbook_id | Integer     | Y | - | 조회하고자 하는 가계부 고유 식별 번호 |
 
-**응답**
+### 응답 (Response)
+
+**응답 예시**
 
 ```json=
 [
@@ -552,7 +556,9 @@ localhost:5000/api/accounts?accountbook_id=1
 | :----: | :--------------: | :-------: | :-------: |  :----------: |
 | accountbook_id | Integer     | Y | - | 조회하고자 하는 가계부 고유 식별 번호 |
 
-**응답**
+### 응답 (Response)
+
+**응답 예시**
 
 ```json=
 [
