@@ -11,7 +11,7 @@
 
 ###  Summary
 
-#### [유저 (User)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#1-login)
+#### [유저 (User)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#1-%EC%9C%A0%EC%A0%80-user)
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
@@ -53,7 +53,7 @@
 | DELETE   | api/transactions/expenditure/:expenditure_id | 가계부 내 특정 지출 내역 삭제 |
 
 
-#### [카테고리 (Category)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#5-category)
+#### [카테고리 (Category)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#4-%EA%B1%B0%EB%9E%98-%EB%82%B4%EC%97%AD-transaction)
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
