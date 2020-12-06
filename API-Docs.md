@@ -170,6 +170,7 @@ http://localhost:5000/api/oauth/logout
 | 메서드 | 요청 URI   | 설명 |
 | ------ | --------- | -------------------------------------- |
 | GET      | api/accountbooks | 유저가 소유한 가계부 목록 조회 |
+
 <br>
 
 ### 요청 (Request)
@@ -216,6 +217,8 @@ http://localhost:5000/api/accountbooks
 | 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
 | POST   | api/transactions/income		 | 수입 거래내역 생성 |
+
+<br>
 
 ### 요청 (Request)
 
@@ -295,6 +298,8 @@ localhost:5000/api/transactions/income
 | ------ | --------- | -------------------------------------- |
 | POST   | api/transactions/expenditure		 | 수입 거래내역 생성 |
 
+<br>
+
 ### 요청 (Request)
 
 **요청문 예시**
@@ -373,6 +378,8 @@ localhost:5000/api/transactions/expenditure
 | ------ | --------- | -------------------------------------- |
 | GET   | api/transacions?accountbook_id&start_date&end_date | 수입 거래내역 생성 |
 
+<br>
+
 ### 요청 (Request)
 
 **요청문 예시**
@@ -380,6 +387,9 @@ localhost:5000/api/transactions/expenditure
 ```
 localhost:5000/api/transactions?accountbook_id=1&start_date=2020.11.01&end_date=2020.12.31
 ```
+
+<br>
+
 ### 응답 (Response)
 
 **응답 예시**
@@ -425,6 +435,8 @@ localhost:5000/api/transactions?accountbook_id=1&start_date=2020.11.01&end_date=
 | 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
 | GET   | api/categories/income/?accountbook_id	 | 수입 카테고리 조회 |
+
+<br>
 
 ### 요청 (Request)
 
@@ -482,6 +494,8 @@ localhost:5000/api/categories/income?accountbook_id=1
 | ------ | --------- | -------------------------------------- |
 | GET   | api/categories/expenditure/?accountbook_id	| 가계부에 속한 지출 카테고리 조회 |
 
+<br>
+
 ### 요청 (Request)
 
 **요청문 예시**
@@ -495,6 +509,8 @@ localhost:5000/api/categories/expenditure?accountbook_id=1
 | 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
 | :----: | :--------------: | :-------: | :-------: |  :----------: |
 | accountbook_id | Integer     | Y | - | 조회하고자 하는 가계부 고유 식별 번호 |
+
+<br>
 
 ### 응답 (Response)
 
@@ -542,6 +558,8 @@ localhost:5000/api/categories/expenditure?accountbook_id=1
 | ------ | --------- | -------------------------------------- |
 | GET   | api/accounts/?accountbook_id		| 계좌(결제수단) 목록 조회|
 
+<br>
+
 ### 요청 (Request)
 
 **요청문 예시**
@@ -555,6 +573,8 @@ localhost:5000/api/accounts?accountbook_id=1
 | 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
 | :----: | :--------------: | :-------: | :-------: |  :----------: |
 | accountbook_id | Integer     | Y | - | 조회하고자 하는 가계부 고유 식별 번호 |
+
+<br>
 
 ### 응답 (Response)
 
