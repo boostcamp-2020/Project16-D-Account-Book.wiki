@@ -291,11 +291,11 @@ localhost:5000/api/transactions/income
 
 <br>
 
-### 4.2 수입 거래내역 생성
+### 4.2 지출 거래내역 생성
 
 | 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
-| POST   | api/transactions/expenditure		 | 수입 거래내역 생성 |
+| POST   | api/transactions/expenditure		 | 지출 거래내역 생성 |
 
 <br>
 
@@ -357,7 +357,6 @@ localhost:5000/api/transactions/expenditure
     }
 }
 ```
-
 **응답 정보**
 | 필드 | 데이터 타입 | 설명 |
 | :----: | :----------: | :-----------: |
@@ -370,6 +369,7 @@ localhost:5000/api/transactions/expenditure
 | account | object | 결제수단 카테고리 |
 
 <br>
+
 
 ### 4.5 가계부 수입 지출 내역 조회
 
@@ -427,6 +427,206 @@ localhost:5000/api/transactions?accountbook_id=1&start_date=2020.11.01&end_date=
 | account | object | 결제수단 카테고리 |
 
 <br>
+
+### 4.6 가계부 내 특정 수입 내역 수정
+
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| PATCH   | api/transactions/income/:income_id	| 수입 거래내역 수정 |
+
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/transactions/income/28
+```
+
+**body**
+```body
+{
+    "incomeCategoryId":2,
+    "accountId":2, 
+    "amount":50000, 
+    "content":"안녕하세!요", 
+    "date":"2020-12-04T00:11:00.000Z", 
+    "memo":"반갑습니다."
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| incomeCategoryId | Integer  | Y | - | 수입 카테고리 id |
+| accountId | Integer  | Y | - | 결제수단 Id |
+| amount | Integer  | Y | - | 거래금액 |
+| content | string  | Y | - | 거래내역 내용 |
+| date | date format | Y | - | 거래일 |
+| memo | string | N | - | 거래내역 메모 |
+
+<br>
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+    "id": 28,
+    "amount": 50000,
+    "content": "안녕하세!요",
+    "date": "2020-12-04T00:11:00.000Z",
+    "memo": "반갑습니다.",
+    "category": {
+        "id": 2,
+        "name": "중고판매",
+        "color": "dodgerblue"
+    },
+    "account": {
+        "id": 2,
+        "name": "국민카드",
+        "color": "dodgerblue"
+    }
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 거래내역 id |
+| amount | Integer| 거래금액 |
+| content | string | 거래내역 내용 |
+| date | date format| 거래일 |
+| memo | string | 거래내역 메모 |
+| category | object | 수입 카테고리 |
+| account | object | 결제수단 카테고리 |
+
+<br>
+
+### 4.7 가계부 내 특정 지출 내역 수정
+
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| PATCH   | api/transactions/expenditure/:expenditure_id	| 지출 거래내역 수정 |
+
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/transactions/expenditure/1
+```
+
+**body**
+```body
+{
+    "expenditureCategoryId":1,
+    "accountId":2, 
+    "amount":50000, 
+    "content":"안녕하세!요", 
+    "date":"2020-12-04T00:11:00.000Z", 
+    "memo":"반갑습니다."
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| expenditureCategoryId | Integer  | Y | - | 지출 카테고리 id |
+| accountId | Integer  | Y | - | 결제수단 Id |
+| amount | Integer  | Y | - | 거래금액 |
+| place | string  | Y | - | 거래내역 내용 |
+| date | date format | Y | - | 거래일 |
+| memo | string | N | - | 거래내역 메모 |
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+    "id": 1,
+    "amount": 50000,
+    "place": "맘스터치",
+    "date": "2020-12-04T00:11:00.000Z",
+    "memo": "반갑습니다.",
+    "category": {
+        "id": 1,
+        "name": "식사",
+        "color": "tomato"
+    },
+    "account": {
+        "id": 2,
+        "name": "국민카드",
+        "color": "dodgerblue"
+    }
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 거래내역 id |
+| amount | Integer| 거래금액 |
+| place | string | 거래내역 내용 |
+| date | date format| 거래일 |
+| memo | string | 거래내역 메모 |
+| category | object | 수입 카테고리 |
+| account | object | 결제수단 카테고리 |
+<br>
+
+### 4.8 가계부 내 특정 수입 내역 삭제
+
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| DELETE   | api/transactions/income/:income_id	| 수입 거래내역 삭제 |
+
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/transactions/income/1
+```
+
+### 응답 (Response)
+
+- 정상적으로 삭제했을 경우 204 status 204
+- 완전삭제가아니라 deleted_at 값이 추가됨
+
+<br>
+
+### 4.8 가계부 내 특정 수입 내역 삭제
+
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| DELETE   | api/transactions/expenditure/:expenditure_id	| 지출 거래내역 삭제 |
+
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/transactions/expenditure/1
+```
+
+### 응답 (Response)
+
+- 정상적으로 삭제했을 경우 204 status 204
+- 완전삭제가아니라 deleted_at 값이 추가됨
+
+<br>
+
 
 # 5. 카테고리 (Category)
 ### 5.3 수입 카테고리 조회
