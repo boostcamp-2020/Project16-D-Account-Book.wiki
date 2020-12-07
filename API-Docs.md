@@ -15,7 +15,7 @@
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
-| GET | api/oauth/:provider | OAuth를 활용한 로그인 |
+| GET | api/oauth/login/:provider | OAuth를 활용한 로그인 |
 | GET | api/oauth/logout | 로그아웃 |
 
 #### [가계부 (Accountbook)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#2-%EA%B0%80%EA%B3%84%EB%B6%80-accountbook)
