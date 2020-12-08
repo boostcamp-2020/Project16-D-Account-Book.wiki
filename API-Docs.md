@@ -210,6 +210,195 @@ http://localhost:5000/api/accountbooks
 
 <br>
 
+# 3. 소셜(social)
+
+### 3.1 가계부에 구성원을 추가
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| POST   | 	api/social		 | 가계부에 구성원을 추가 |
+
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/social
+```
+
+**body**
+```body
+{ 
+    "accountbookId":1, 
+    "userId":4
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| accountbookId | Integer  | Y | - | 가계부 id |
+| userId | Integer  | Y | - | 유저 id |
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+    "id": 18,
+    "authority": false,
+    "user": {
+        "id": 4,
+        "nickname": "mu1616",
+        "email": "mu1616@naver.com",
+        "profileUrl": "https://ssl.pstatic.net/static/pwe/address/img_profile.png"
+    }
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | UserAccountbook id |
+| authority | boolean | 권한 |
+| user | object | 유저 정보 |
+
+<br>
+
+### 3.2 가계부에 있는 유저 목록 조회
+
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| POST   | 	api/social/users/?accountbook_id		 | 가계부에 있는 유저 목록 조회 |
+
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/social/users/?accountbook_id=1
+```
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+[
+    {
+        "id": 1,
+        "authority": true,
+        "user": {
+            "id": 1,
+            "nickname": "lacomaco122",
+            "email": "lacomaco122@gmail.com",
+            "profileUrl": "https://i.imgur.com/0kGli9o.jpg"
+        }
+    },
+    {
+        "id": 2,
+        "authority": false,
+        "user": {
+            "id": 2,
+            "nickname": "dbsgusdn34",
+            "email": "dbsgusdn34@nate.com",
+            "profileUrl": "http://k.kakaocdn.net/dn/bVj1JP/btqNf61kIPC/HNvrQA2X1Cylb17MxtPVm1/img_640x640.jpg"
+        }
+    },
+    {
+        "id": 3,
+        "authority": false,
+        "user": {
+            "id": 3,
+            "nickname": "bhko0524",
+            "email": "bhko0524@naver.com",
+            "profileUrl": "https://ssl.pstatic.net/static/pwe/address/img_profile.png"
+        }
+    },
+    {
+        "id": 18,
+        "authority": false,
+        "user": {
+            "id": 4,
+            "nickname": "mu1616",
+            "email": "mu1616@naver.com",
+            "profileUrl": "https://ssl.pstatic.net/static/pwe/address/img_profile.png"
+        }
+    }
+]
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | UserAccountbook id |
+| authority | boolean | 권한 |
+| user | object | 유저 정보 |
+
+<br>
+
+### 3.3 email을 통해서 특정 유저 조회
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| POST   | 	api/social/?user_email		 | email을 통해서 특정 유저 조회 |
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/social/?user_email=mu1616@naver.com
+```
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+    "id": 4,
+    "email": "mu1616@naver.com",
+    "nickname": "mu1616",
+    "profileUrl": "https://ssl.pstatic.net/static/pwe/address/img_profile.png"
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 유저 id |
+| email | string | 유저 이메일 |
+| nickname | string | 유저 닉네임 |
+| ProfileUrl | string | 유저 프로필이미지 주소 |
+
+<br>
+
+### 3.5 가계부 내 특정 유저를 추방
+
+| 메서드 | 요청 URI       | description                       |
+| ------ | --------- | -------------------------------------- |
+| POST   | api/social/?user_id&accountbook_id	 | 가계부 내 특정 유저를 추방|
+
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/social/?user_id=4&accountbook_id=1
+```
+
+### 응답 (Response)
+- 삭제 성공 시 204 status 응답
+
+<br>
+
 # 4. 거래 내역 (Transaction)
 ### 4.1 수입 거래내역 생성
 
