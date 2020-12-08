@@ -72,8 +72,8 @@
 | -------- | --------     | ----------- |
 | POST     | api/accounts | 새로운 계좌(결제수단) 생성 |
 | GET      | api/accounts/?accountbook_id | 계좌(결제수단) 목록 조회 |
-| PATCH    | api/accounts/:accounts_id | 계좌(결제수단) 수정 |
-| DELETE   | api/accounts/:accounts_id | 계좌(결제수단) 삭제 |
+| PATCH    | api/accounts/:account_id | 계좌(결제수단) 수정 |
+| DELETE   | api/accounts/:account_id | 계좌(결제수단) 삭제 |
 
 #### [CSV]()
 
