@@ -28,7 +28,7 @@
 | PATCH    | api/accountbooks/:accountbook_id | 일반구성원이 수행하는 가계부 표지 수정 |
 | DELETE   | api/accountbooks/:id | 가계부 삭제 |
 
-#### [소셜 (Social)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#3-소셜-social)
+#### [소셜 (Social)]()
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
