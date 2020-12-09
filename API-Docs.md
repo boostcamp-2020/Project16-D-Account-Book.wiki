@@ -15,7 +15,6 @@
 
 | 메서드 | 요청 URI   | 설명 |
 | -------- | -------- | ----------- |
-| GET | api/oauth/login/:provider | OAuth를 활용한 로그인 |
 | GET | api/oauth/logout | 로그아웃 |
 
 #### [가계부 (Accountbook)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#2-%EA%B0%80%EA%B3%84%EB%B6%80-accountbook)
@@ -87,54 +86,7 @@
 
 # 1. 유저 (User)
 
-### 1-1. OAuth 로그인
-
-| 메서드 | 요청 URI   | 설명 |
-| ------ | --------- | -------------------------------------- |
-| GET   | api/oauth/login/:provider | OAuth를 활용한 로그인 |
-
-<br>
-
-### 요청 (Request)
-
-**요청문 예시**
-
-```
-http://localhost:5000/api/oauth/login/naver
-```
-
-**요청 변수 정보**
-
-| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
-| :----: | :--------------: | :-------: | :-------: |  :----------: |
-| provider | String     | Y | - | OAuth 인증 제공자 이름 <br>1) 네이버 로그인: 'naver'<br> 2) 카카오 로그인: 'kakao' |
-
-<br>
-
-### 응답 (Response)
-
-- `ctx.cookies`에 jwt 토큰값이 담긴다.
-- `ctx.state.user`에 다음과 같은 정보가 담겨 반환된다.
-```json=
-{
-  id: 1,
-  provider: 'naver',
-  nickname: 'testNickname',
-  profileUrl: 'https://i.imgur.com/0kGli9o.jpg'
-}
-```
-
-**응답 정보**
-| 필드 | 데이터 타입 | 설명 |
-| :----: | :----------: | :-----------: |
-| id  | Integer | 사용자 고유 회원번호 |
-| provider | String | 인증 제공자 이름 |
-| nickname | String | 사용자 별명 |
-| profileUrl | String | 사용자 프로필사진 URL |
-
-<br>
-
-### 1-2. 로그아웃
+### 1-1. 로그아웃
 
 | 메서드 | 요청 URI   | 설명 |
 | ------ | --------- | -------------------------------------- |
@@ -158,7 +110,7 @@ http://localhost:5000/api/oauth/logout
 
 **응답 코드**
 - 로그아웃이 성공적으로 수행될 경우, status 204
-- 로그아웃이 실패했을 경우, status 500
+- 로그아웃이 실패했을 경우, status 401
 
 <br>
 
