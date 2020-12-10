@@ -34,7 +34,7 @@
 | POST     | api/social | 가계부에 구성원을 추가  |
 | GET      | api/social/users/?accountbook_id | 가계부에 있는 유저 목록 조회 |
 | GET      | api/social/?user_email | email을 통해서 특정 유저 조회 |
-| PATCH    | api/social | 특정 구성원에게 관리자 권한 부여 |
+| PATCH    | api/social/user_accountbook_id | 특정 구성원에게 관리자 권한 부여 |
 | DELETE   | api/social/?user_id&accountbook_id | 가계부 내 특정 유저를 추방 |
 
 #### [거래 내역 (Transaction)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#4-%EA%B1%B0%EB%9E%98-%EB%82%B4%EC%97%AD-transaction)
