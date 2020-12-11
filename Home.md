@@ -84,3 +84,4 @@
 | 2020.11.26(목) 10:20-12:00 | [:paperclip:](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/2020.11.26(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020.11.30(월) 11:30-17:00 | [:paperclip:](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/2020.11.30(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 | 2020.12.08(화) 11:00-15:50 | [:paperclip:](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/2020.12.08(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
+| 2020.12.11(금) 18:00-19:40 | [:paperclip:](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/2020.12.11(%EA%B8%88)-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
