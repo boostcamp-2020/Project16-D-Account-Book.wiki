@@ -49,9 +49,9 @@
 - 업로드 된 csv 파일을 백엔드에 보내서 분석하고 싶었으나 FE에서 분석을 하지 않고 보낼 시 많은 문제를 겪었다.
 
 #### load spinner 적용
-    - isLoading(boolean) 값을 store에서 관리
-    - default: true
-    - fetching 작업이 끝나면 isLoading을 false로
+- isLoading(boolean) 값을 store에서 관리
+- default: true
+- fetching 작업이 끝나면 isLoading을 false로
 
 </p>
 </details>
