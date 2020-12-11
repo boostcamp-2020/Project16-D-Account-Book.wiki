@@ -1,6 +1,6 @@
 # 4주차 피어세션 
 
-<details><summary> 24그룹 </summary>
+<details><summary> 24그룹 (J131 윤현우 참가) </summary>
 <p>
 
 ## 🔥 참여 캠퍼
@@ -56,7 +56,7 @@
 </p>
 </details>
 
-<details><summary> 25그룹 </summary>
+<details><summary> 25그룹 (J045 김영근 참가) </summary>
 <p>
 
 내용을 채워주시면 되겠습니다.
@@ -64,7 +64,7 @@
 </p>
 </details>
 
-<details><summary> 26그룹 </summary>
+<details><summary> 26그룹 (J004 강민수 참가) </summary>
 <p>
 
 내용을 채워주시면 되겠습니다.
@@ -72,7 +72,7 @@
 </p>
 </details>
 
-<details><summary> 27그룹 </summary>
+<details><summary> 27그룹 (J009 고병화 참가) </summary>
 <p>
 
 내용을 채워주시면 되겠습니다.
