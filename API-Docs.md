@@ -528,13 +528,7 @@ localhost:5000/api/transactions/text-parsing
 **body**
 ```body
 { 
-    "text":1, 
-    "expenditureCategoryId":1,
-    "accountId":1, 
-    "amount":5000, 
-    "place":"안녕하세요", 
-    "date":"2020-12-04", 
-    "memo":"반갑습니다."
+    "text": "[Web발신]\n우리(1234) 체크승인\n홍*동님\n10,000원\n11/03 10:03\n스타벅스코리아"
 }
 ```
 
@@ -542,13 +536,7 @@ localhost:5000/api/transactions/text-parsing
 
 | 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
 | :----: | :--------------: | :-------: | :-------: |  :----------: |
-| accountbookId | Integer  | Y | - | 가계부 id |
-| incomeCategoryId | Integer  | Y | - | 수입 카테고리 id |
-| accountId | Integer  | Y | - | 결제수단 Id |
-| amount | Integer  | Y | - | 거래금액 |
-| place | string  | Y | - | 거래내역 내용 |
-| date | date format | Y | - | 거래일 |
-| memo | string | N | - | 거래내역 메모 |
+| text | string | Y | - | 파싱하고자 하는 결제 내역 문자 내용 |
 
 <br>
 
@@ -558,37 +546,27 @@ localhost:5000/api/transactions/text-parsing
 
 ```json=
 {
-    "id": 16,
-    "amount": 5000,
-    "place": "장소",
-    "date": "2020-12-04T00:00:00.000Z",
-    "memo": "반갑습니다.",
-    "category": {
-        "id": 1,
-        "name": "식사",
-        "color": "#1E90FF"
-    },
-    "account": {
-        "id": 1,
-        "name": "삼성카드",
-        "color": "#1E90FF"
-    }
+    "transactionType": "승인",
+    "isDeposit": false,
+    "cardname": "우리",
+    "amount": 10000,
+    "date": "11/03",
+    "time": "10:03"
 }
 ```
 **응답 정보**
 | 필드 | 데이터 타입 | 설명 |
 | :----: | :----------: | :-----------: |
-| id | Integer | 거래내역 id |
-| amount | Integer| 거래금액 |
-| place | string | 거래내역 내용 |
-| date | date format| 거래일 |
-| memo | string | 거래내역 메모 |
-| category | object | 수입 카테고리 |
-| account | object | 결제수단 카테고리 |
+| transactionType | string | 거래 타입\n- "승인" : 정상적인 지출 결제 내역\n- "취소" : 정상적인 수입 결제 내역\n - "거절": 처리할 수 없는 결제 내역 |
+| isDeposit | boolean | 수입인지 여부\n- true: 수입\n- false: 지출 |
+| cardname | string | 결제수단 이름 |
+| amount | Interger | 금액 |
+| date | string | 거래가 발생한 날짜 |
+| time | string | 거래가 발생한 시각 |
 
 <br>
 
-### 4.5 가계부 수입 지출 내역 조회
+### 4.4 가계부 수입 지출 내역 조회
 
 | 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
@@ -645,7 +623,7 @@ localhost:5000/api/transactions?accountbook_id=1&start_date=2020.11.01&end_date=
 
 <br>
 
-### 4.6 가계부 내 특정 수입 내역 수정
+### 4.5 가계부 내 특정 수입 내역 수정
 
 | 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
@@ -723,7 +701,7 @@ localhost:5000/api/transactions/income/28
 
 <br>
 
-### 4.7 가계부 내 특정 지출 내역 수정
+### 4.6 가계부 내 특정 지출 내역 수정
 
 | 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
@@ -817,11 +795,11 @@ localhost:5000/api/transactions/income/1
 ### 응답 (Response)
 
 - 정상적으로 삭제했을 경우 204 status 204
-- 완전삭제가아니라 deleted_at 값이 추가됨
+- 완전 삭제가 아니라 deleted_at 값이 추가됨
 
 <br>
 
-### 4.8 가계부 내 특정 수입 내역 삭제
+### 4.7 가계부 내 특정 지출 내역 삭제
 
 | 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
