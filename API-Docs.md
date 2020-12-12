@@ -5,8 +5,8 @@
 > API 개발할 때마다 요청 변수(서브 쿼리 내용), reqeust body, response, 요청문 샘플을 적어주기<br>
 >
 > - GET일때는 요청문 예시, 응답 정보, 응답 예시
-> - POST일때는 요청 변수 정보, 응답 정보, 응답 예시
-> - PATCH일때는 요청 변수 정보, 응답 정보, 응답 예시
+> - POST일때는 요청 body 정보, 요청 body 예시, 응답 정보, 응답 예시
+> - PATCH일때는 요청 body 정보, 요청 body 예시, 응답 정보, 응답 예시
 > - DELETE일때는 요청문 예시, 응답 정보, 응답 예시
 
 ###  Summary
@@ -43,14 +43,12 @@
 | -------- | -------- | ----------- |
 | POST     | api/transactions/income | 가계부 수입 내역 생성 |
 | POST     | api/transactions/expenditure | 가계부 지출 내역 생성 |
-| POST     | api/transactions/income/text-parsing | 수입 관련 SMS/MMS 내용을 적절하게 파싱 |
-| POST     | api/transactions/expenditure/text-parsing | 지출 관련 SMS/MMS 내용을 적절하게 파싱 |
+| POST     | api/transactions/text-parsing | 결제 내역 SMS/MMS 내용을 적절하게 파싱 |
 | GET      | api/transacions?accountbook_id&start_date&end_date | 가계부 수입 지출 내역 조회 |
 | PATCH    | api/transactions/income/:income_id | 가계부 내 특정 수입 내역 수정   |
 | PATCH    | api/transactions/expenditure/:expenditure_id| 가계부 내 특정 지출 내역 수정 |
 | DELETE   | api/transactions/income/:income_id | 가계부 내 특정 수입 내역 삭제 |
 | DELETE   | api/transactions/expenditure/:expenditure_id | 가계부 내 특정 지출 내역 삭제 |
-
 
 #### [카테고리 (Category)](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs#5-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-category)
 
@@ -224,7 +222,7 @@ localhost:5000/api/social
 
 | 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
-| POST   | 	api/social/users/?accountbook_id		 | 가계부에 있는 유저 목록 조회 |
+| GET | 	api/social/users/?accountbook_id		 | 가계부에 있는 유저 목록 조회 |
 
 <br>
 
@@ -297,7 +295,7 @@ localhost:5000/api/social/users/?accountbook_id=1
 ### 3.3 email을 통해서 특정 유저 조회
 | 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
-| POST   | 	api/social/?user_email		 | email을 통해서 특정 유저 조회 |
+| GET   | 	api/social/?user_email		 | email을 통해서 특정 유저 조회 |
 
 ### 요청 (Request)
 
@@ -334,7 +332,7 @@ localhost:5000/api/social/?user_email=mu1616@naver.com
 
 | 메서드 | 요청 URI       | description                       |
 | ------ | --------- | -------------------------------------- |
-| POST   | api/social/?user_id&accountbook_id	 | 가계부 내 특정 유저를 추방|
+| DELETE   | api/social/?user_id&accountbook_id	 | 가계부 내 특정 유저를 추방|
 
 <br>
 
@@ -511,6 +509,84 @@ localhost:5000/api/transactions/expenditure
 
 <br>
 
+### 4.3 결제 내역 SMS/MMS 파싱
+
+| 메서드 | 요청 URI       | description                        |
+| ------ | --------- | -------------------------------------- |
+| POST     | api/transactions/text-parsing | 결제 내역 SMS/MMS 내용을 적절하게 파싱 |
+
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/transactions/text-parsing
+```
+
+**body**
+```body
+{ 
+    "text":1, 
+    "expenditureCategoryId":1,
+    "accountId":1, 
+    "amount":5000, 
+    "place":"안녕하세요", 
+    "date":"2020-12-04", 
+    "memo":"반갑습니다."
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| accountbookId | Integer  | Y | - | 가계부 id |
+| incomeCategoryId | Integer  | Y | - | 수입 카테고리 id |
+| accountId | Integer  | Y | - | 결제수단 Id |
+| amount | Integer  | Y | - | 거래금액 |
+| place | string  | Y | - | 거래내역 내용 |
+| date | date format | Y | - | 거래일 |
+| memo | string | N | - | 거래내역 메모 |
+
+<br>
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+    "id": 16,
+    "amount": 5000,
+    "place": "장소",
+    "date": "2020-12-04T00:00:00.000Z",
+    "memo": "반갑습니다.",
+    "category": {
+        "id": 1,
+        "name": "식사",
+        "color": "#1E90FF"
+    },
+    "account": {
+        "id": 1,
+        "name": "삼성카드",
+        "color": "#1E90FF"
+    }
+}
+```
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 거래내역 id |
+| amount | Integer| 거래금액 |
+| place | string | 거래내역 내용 |
+| date | date format| 거래일 |
+| memo | string | 거래내역 메모 |
+| category | object | 수입 카테고리 |
+| account | object | 결제수단 카테고리 |
+
+<br>
 
 ### 4.5 가계부 수입 지출 내역 조회
 
