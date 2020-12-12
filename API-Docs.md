@@ -72,14 +72,6 @@
 | PATCH    | api/accounts/:account_id | 계좌(결제수단) 수정 |
 | DELETE   | api/accounts/:account_id | 계좌(결제수단) 삭제 |
 
-#### [CSV]()
-
-| 메서드 | 요청 URI   | 설명 |
-| -------- | -------- | ----------- |
-| POST    | api/csv | 사용자가 업로드한 CSV 파일을 전체 거래내역에 추가 |
-| GET    | api/csv/?accountbook_id | 전체 거래내역을 CSV 파일로 만들어 반환 |
-
-
 <br>
 
 # 1. 유저 (User)
