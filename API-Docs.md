@@ -926,7 +926,6 @@ localhost:5000/api/categories/income
   id: 7,
   name: '안녕',
   color: '#000000',
-  accountbookId: 1,
 }
 ```
 
@@ -978,7 +977,6 @@ localhost:5000/api/expenditure/income
   id: 7,
   name: '안녕',
   color: '#000000',
-  accountbookId: 1,
 }
 ```
 
@@ -1148,7 +1146,6 @@ localhost:5000/api/categories/income/7
   id: 7,
   name: '안녕',
   color: '#000000',
-  accountbookId: 1,
 }
 ```
 
@@ -1198,7 +1195,6 @@ localhost:5000/api/categories/expenditure/7
   id: 7,
   name: '안녕',
   color: '#000000',
-  accountbookId: 1,
 }
 ```
 
