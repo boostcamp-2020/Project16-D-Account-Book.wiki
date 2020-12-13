@@ -983,7 +983,7 @@ localhost:5000/api/expenditure/income
 **응답 정보**
 | 필드 | 데이터 타입 | 설명 |
 | :----: | :----------: | :-----------: |
-| id | Integer | 수입 카테고리 id |
+| id | Integer | 지출 카테고리 id |
 | color | string  | Y | - | 색상 |
 | name | string  | Y | - | 이름 |
 
@@ -1201,7 +1201,7 @@ localhost:5000/api/categories/expenditure/7
 **응답 정보**
 | 필드 | 데이터 타입 | 설명 |
 | :----: | :----------: | :-----------: |
-| id | Integer | 수입 카테고리 id |
+| id | Integer | 지출 카테고리 id |
 | color | string  | Y | - | 색상 |
 | name | string  | Y | - | 이름 |
 
@@ -1244,8 +1244,59 @@ localhost:5000/api/categories/expenditure/1
 <br>
 
 # 6. 계좌/결제수단 (Account)
+### 6.1 새로운 계좌(결제수단) 생성
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| POST   | 	api/accounts	| 새로운 계좌(결제수단) 생성|
 
-### 6.2 지출 카테고리 조회
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/accounts
+```
+
+**body**
+```body
+{ 
+    "accountbookId":1, 
+    "color": "#000000"
+    "name": "안녕"
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| accountbookId | Integer  | Y | - | 가계부 id |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+  id: 7,
+  name: '안녕',
+  color: '#000000',
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 수입 카테고리 id |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+<br>
+
+
+### 6.2 계좌(결제수단) 목록 조회
 
 | 메서드 | 요청 URI       | description                            |
 | ------ | --------- | -------------------------------------- |
@@ -1309,3 +1360,68 @@ localhost:5000/api/accounts?accountbook_id=1
 | id  | Integer | 해당 가계부 내에 존재하는 결제수단 고유 식별 번호 |
 | name | String | 해당 가계부 내에 존재하는 결제수단 이름 |
 | color | String | 해당 가계부 내에 존재하는 결제수단 라벨의 색상 |
+
+## 6.3 계좌(결제수단) 수정
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| PATCH   | api/accounts/:account_id		| 계좌(결제수단) 목록 조회|
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/accounts/7
+```
+
+**body**
+```body
+{ 
+    "color": "#000000"
+    "name": "안녕"
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+  id: 7,
+  name: '안녕',
+  color: '#000000',
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 계좌(결제수단) id |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+<br>
+
+### 6.4 계좌(결제수단) 삭제
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| DELETE   | api/accounts/:account_id		| 계좌(결제수단) 삭제|
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/accounts/1
+```
+
+### 응답 (Response)
+- 삭제 성공 시 204 status 응답
