@@ -887,6 +887,110 @@ localhost:5000/api/transactions/income/1
 <br>
 
 # 5. 카테고리 (Category)
+### 5.1 수입 카테고리 생성
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| POST  | 	api/categories/income	 | 수입 카테고리 생성 |
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/categories/income
+```
+
+**body**
+```body
+{ 
+    "accountbookId":1, 
+    "color": "#000000"
+    "name": "안녕"
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| accountbookId | Integer  | Y | - | 가계부 id |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+  id: 7,
+  name: '안녕',
+  color: '#000000',
+  accountbookId: 1,
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 수입 카테고리 id |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+<br>
+
+### 5.2 지출 카테고리 생성
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| POST  | 	api/categories/expenditure | 지출 카테고리 생성 |
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/expenditure/income
+```
+
+**body**
+```body
+{ 
+    "accountbookId":1, 
+    "color": "#000000"
+    "name": "안녕"
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| accountbookId | Integer  | Y | - | 가계부 id |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+  id: 7,
+  name: '안녕',
+  color: '#000000',
+  accountbookId: 1,
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 수입 카테고리 id |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+<br>
+
 ### 5.3 수입 카테고리 조회
 
 | 메서드 | 요청 URI       | description                            |
@@ -1004,6 +1108,142 @@ localhost:5000/api/categories/expenditure?accountbook_id=1
 | id  | Integer | 해당 가계부 내에 존재하는 지출 카테고리 고유 식별 번호 |
 | name | String | 해당 가계부 내에 존재하는 지출 카테고리 이름 |
 | color | String | 해당 가계부 내에 존재하는 지출 카테고리 라벨의 색상 |
+
+<br>
+
+### 5.5 수입 카테고리 수정
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| PATCH  | api/categories/income/:income_category_id | 수입 카테고리 수정 |
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/categories/income/7
+```
+
+**body**
+```body
+{ 
+    "color": "#000000"
+    "name": "안녕"
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+  id: 7,
+  name: '안녕',
+  color: '#000000',
+  accountbookId: 1,
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 수입 카테고리 id |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+<br>
+
+### 5.6 지출 카테고리 수정
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| PATCH  | api/categories/expenditure/:expenditure_category_id | 지출 카테고리 수정 |
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/categories/expenditure/7
+```
+
+**body**
+```body
+{ 
+    "color": "#000000"
+    "name": "안녕"
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+  id: 7,
+  name: '안녕',
+  color: '#000000',
+  accountbookId: 1,
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | 수입 카테고리 id |
+| color | string  | Y | - | 색상 |
+| name | string  | Y | - | 이름 |
+
+<br>
+
+### 5.7 수입 카테고리 삭제
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| DELETE   | 	api/categories/income/:income_category_id| 수입 카테고리 삭제|
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/categories/income/1
+```
+
+### 응답 (Response)
+- 삭제 성공 시 204 status 응답
+
+<br>
+
+### 5.8 지출 카테고리 삭제
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| DELETE   | 	api/categories/expenditure/:expenditure_category_id| 지출 카테고리 삭제|
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/categories/expenditure/1
+```
+
+### 응답 (Response)
+- 삭제 성공 시 204 status 응답
 
 <br>
 
