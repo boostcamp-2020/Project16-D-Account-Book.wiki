@@ -152,6 +152,24 @@ http://localhost:5000/api/accountbooks
 
 <br>
 
+## 2.5 가계부 삭제
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| DELETE   | 	api/accountbooks/:accountbook_id		 | 가계부 삭제 |
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/accountbooks/1
+```
+
+### 응답 (Response)
+- 삭제 성공 시 204 status 응답
+
+<br>
+
 # 3. 소셜(social)
 
 ### 3.1 가계부에 구성원을 추가
@@ -317,6 +335,60 @@ localhost:5000/api/social/?user_email=mu1616@naver.com
 | email | string | 유저 이메일 |
 | nickname | string | 유저 닉네임 |
 | ProfileUrl | string | 유저 프로필이미지 주소 |
+
+<br>
+
+### 3.4 특정 구성원에게 관리자 권한 부여
+| 메서드 | 요청 URI       | description                       |
+| ------ | --------- | -------------------------------------- |
+| PATCH   | 	api/social/:user_accountbook_id	 | 특정 구성원에게 관리자 권한 부여|
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/social/5
+```
+**body**
+```body
+{ 
+    "authority":1, 
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| authority | boolean  | Y | - | 권한(1=admin,0=일반유저) |
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+    id: 5,
+    authority: true,
+    accountbookId: 1,
+    user: {
+      id: 6,
+      nickname: 'dpqjdy7777',
+      email: 'dpqjdy7777@naver.com',
+      profileUrl: 'https://i.imgur.com/0kGli9o.jpg',
+      provider: 'naver'
+    }
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id | Integer | user_accountbook id |
+| authority| boolean| 권한 |
+| accountbookId | Integer | accountbook id |
+| user | object| 유저 정보 |
 
 <br>
 
