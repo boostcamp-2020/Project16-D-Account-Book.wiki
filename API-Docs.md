@@ -840,29 +840,6 @@ localhost:5000/api/transactions/expenditure/1
 | account | object | 결제수단 카테고리 |
 <br>
 
-### 4.8 가계부 내 특정 수입 내역 삭제
-
-| 메서드 | 요청 URI       | description                            |
-| ------ | --------- | -------------------------------------- |
-| DELETE   | api/transactions/income/:income_id	| 수입 거래내역 삭제 |
-
-<br>
-
-### 요청 (Request)
-
-**요청문 예시**
-
-```
-localhost:5000/api/transactions/income/1
-```
-
-### 응답 (Response)
-
-- 정상적으로 삭제했을 경우 204 status 204
-- 완전 삭제가 아니라 deleted_at 값이 추가됨
-
-<br>
-
 ### 4.7 가계부 내 특정 지출 내역 삭제
 
 | 메서드 | 요청 URI       | description                            |
@@ -886,6 +863,28 @@ localhost:5000/api/transactions/expenditure/1
 
 <br>
 
+### 4.8 가계부 내 특정 수입 내역 삭제
+
+| 메서드 | 요청 URI       | description                            |
+| ------ | --------- | -------------------------------------- |
+| DELETE   | api/transactions/income/:income_id	| 수입 거래내역 삭제 |
+
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+localhost:5000/api/transactions/income/1
+```
+
+### 응답 (Response)
+
+- 정상적으로 삭제했을 경우 204 status 204
+- 완전 삭제가 아니라 deleted_at 값이 추가됨
+
+<br>
 
 # 5. 카테고리 (Category)
 ### 5.3 수입 카테고리 조회
