@@ -136,6 +136,7 @@ http://localhost:5000/api/accountbooks
         "description": "테스트용 accountbook",
         "color": "#1E90FF",
         "accountbookId":1
+        "accountbook.title": "accountbook"
     },
     ...
 ]
@@ -149,7 +150,7 @@ http://localhost:5000/api/accountbooks
 | description | String | 사용자가 설정해놓은 가계부에 대한 설명 |
 | color | String | 사용자가 설정해놓은 가계부 색상 |
 | accountbookId | Integer | 해당 가계부의 고유 식별 번호 |
-
+| accountbook.title| string | 해당 가계부의 이름 |
 <br>
 
 ## 2.5 가계부 삭제
