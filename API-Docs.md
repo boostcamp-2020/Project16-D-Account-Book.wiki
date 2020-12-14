@@ -135,8 +135,8 @@ http://localhost:5000/api/accountbooks
 | 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
 | :----: | :--------------: | :-------: | :-------: |  :----------: |
 | title | string | Y | - | 해당 가계부의 이름 |
-| description | String | 사용자가 설정해놓은 가계부에 대한 설명 |
-| color | String | 사용자가 설정해놓은 가계부 색상 |
+| description | String | - | 사용자가 설정해놓은 가계부에 대한 설명 |
+| color | String | - | 사용자가 설정해놓은 가계부 색상 |
 
 <br>
 
