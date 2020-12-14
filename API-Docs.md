@@ -106,6 +106,67 @@ http://localhost:5000/api/oauth/logout
 
 # 2. 가계부 (Accountbook)
 
+### 2-1. 가계부 생성
+| 메서드 | 요청 URI   | 설명 |
+| ------ | --------- | -------------------------------------- |
+| POST     | api/accountbooks | 가계부 생성 |
+
+<br>
+
+### 요청 (Request)
+
+**요청문 예시**
+
+```
+http://localhost:5000/api/accountbooks
+```
+
+**body**
+```body
+{ 
+    "title": "모아 공동 가계부", 
+    "color": "#123456",
+    "description": "민수, 병화, 영근, 현우의 공동 가계부"
+}
+```
+
+**요청 변수 정보**
+
+| 요청 변수명 | 	데이터 타입 | 필수 여부 | 기본값 | 설명 |
+| :----: | :--------------: | :-------: | :-------: |  :----------: |
+| title | string | Y | - | 해당 가계부의 이름 |
+| description | String | 사용자가 설정해놓은 가계부에 대한 설명 |
+| color | String | 사용자가 설정해놓은 가계부 색상 |
+
+<br>
+
+### 응답 (Response)
+
+**응답 예시**
+
+```json=
+{
+    "id": 11,
+    "authority": 1,
+    "description": "민수, 병화, 영근, 현우의 공동 가계부",
+    "color": "#123456",
+    "accountbookId": 4,
+    "accountbook.title": "모아 공동 가계부"
+}
+```
+
+**응답 정보**
+| 필드 | 데이터 타입 | 설명 |
+| :----: | :----------: | :-----------: |
+| id  | Integer | 사용자와 가계부 간 관계 테이블 내 고유 식별 번호 |
+| authority | Boolean | 해당 가계부에 대한 관리자 권한 여부<br>- true: 관리자 권한<br>- false: 일반 사용자 권한<br>* POST 메서드의 응답에서 authority는 무조건 true |
+| description | String | 사용자가 설정해놓은 가계부에 대한 설명 |
+| color | String | 사용자가 설정해놓은 가계부 색상 |
+| accountbookId | Integer | 해당 가계부의 고유 식별 번호 |
+| accountbook.title | string | 해당 가계부의 이름 |
+
+<br>
+
 ### 2-2. 가계부 목록 조회
 
 | 메서드 | 요청 URI   | 설명 |
@@ -150,7 +211,8 @@ http://localhost:5000/api/accountbooks
 | description | String | 사용자가 설정해놓은 가계부에 대한 설명 |
 | color | String | 사용자가 설정해놓은 가계부 색상 |
 | accountbookId | Integer | 해당 가계부의 고유 식별 번호 |
-| accountbook.title| string | 해당 가계부의 이름 |
+| accountbook.title | string | 해당 가계부의 이름 |
+
 <br>
 
 ## 2.5 가계부 삭제
