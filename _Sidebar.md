@@ -38,6 +38,8 @@
 
 #### ✏️ [API Docs](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/API-Docs)
 
+#### 🎥 [데모 영상 시나리오](https://github.com/boostcamp-2020/Project16-D-Account-Book/wiki/%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
+
 ---
 
 #### 📖 [학습공유](https://www.notion.so/8d876224ab0e41c3af9207b0183967dc)
